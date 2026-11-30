@@ -13,7 +13,7 @@ addLayer("P", {
     baseResource: "points", 
     baseAmount() {return player.points}, 
     type: "normal", 
-    exponent: 0.5, 
+    exponent: 90.00, 
     row: 0,
     hotkeys: [
         {key: "P", description: "P: Reset for Prestige Points", onPress(){if (canReset(this.layer)) doReset(this.layer)}},
