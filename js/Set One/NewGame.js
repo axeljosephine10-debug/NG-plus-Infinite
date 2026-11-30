@@ -15,11 +15,11 @@ addLayer("NG", {
     // static for this is garbage
     let id = player.NG.points
     let table = [
-      new Decimal(10), new Decimal(20), new Decimal(1e3),
-      new Decimal(2e4), new Decimal(1.5e7), new Decimal(2.5e11),
-      new Decimal(1e18), new Decimal(5e47), new Decimal(1e106),
-      new Decimal(1e212), new Decimal("1.78e308"), new Decimal("3e450"),
-      new Decimal("6e900"), new Decimal("12e2250"), new Decimal("24e6500")
+      new Decimal(10), new Decimal(15), new Decimal(1e2),
+      new Decimal(2e3), new Decimal(5e6), new Decimal(1e10),
+      new Decimal(1e16), new Decimal(5e30), new Decimal(1e50),
+      new Decimal(1e160), new Decimal("1e220"), new Decimal("3e400"),
+      new Decimal("6e900"), new Decimal("12e2100"), new Decimal("24e6491")
       ]
     return table[id]
   },
@@ -28,7 +28,7 @@ addLayer("NG", {
     let gainR = getPointGen().clampMin(1);
     let currentR = player.points;
     let left = new Decimal(need).sub(currentR)
-    if (need.gte("1.78e308")) {
+    if (need.gte("1e220")) {
       return new Decimal(1)
     }
     if (gainR.gt(0)) {
